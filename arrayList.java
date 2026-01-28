@@ -1,0 +1,21 @@
+import java.util.ArrayList;
+import java.util.Scanner;
+public class arrayList {
+    public static void main(String[] args) {
+        ArrayList<Integer> list=new ArrayList<>();
+        Scanner in=new Scanner(System.in);
+//        list.add(33);
+//        list.add(44);
+//        list.add(55);
+//        list.add(66);
+//        list.remove(3);
+//        list.get(2);
+//        System.out.println(list);
+        for(int i=0;i<5;i++){
+            list.add(in.nextInt());
+        }
+        for(int i=0;i<5;i++){
+            System.out.println(list.get(i));
+        }
+    }
+}
